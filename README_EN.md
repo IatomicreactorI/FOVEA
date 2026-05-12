@@ -268,7 +268,3 @@ Completed analyses under the same `experiment_name` are skipped. Use a different
 Remove analysts from the `workflow_analysts` list, or set `enable_skills: false` to disable CV sub-skills (VLM-only mode).
 
 ---
-
-## License
-
-[TBD]
